@@ -35,7 +35,7 @@
     "@saberhq/chai-solana": "^1.10.1",
     "@saberhq/eslint-config": "^1.10.1",
     "@saberhq/solana-contrib": "^1.10.4",
-    "@saberhq/token-utils": "^1.10.1",
+    "@saberhq/token-utils": "^3.0.0",
     "@solana/spl-token-registry": "^0.2.499",
     "@solana/web3.js": "^1.31.0",
     "@types/bn.js": "^5.1.0",
